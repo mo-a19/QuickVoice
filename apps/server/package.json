@@ -39,7 +39,7 @@
     "fflate": "^0.8.3",
     "helmet": "^8.1.0",
     "http-status-codes": "^2.3.0",
-    "inngest": "^4.7.0",
+    "inngest": "^4.28.1",
     "ioredis": "5.10.1",
     "livekit-server-sdk": "^2.15.1",
     "morgan": "^1.11.0",
